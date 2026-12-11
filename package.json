@@ -6,6 +6,6 @@
     "start": "node server.js"
   },
   "dependencies": {
-    "haxball.js": "latest"
+    "node-haxball": "2.3.1"
   }
 }
